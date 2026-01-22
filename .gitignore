@@ -1,0 +1,25 @@
+data/
+outputs/
+outputs_vis/
+
+
+*.txt
+
+
+# 忽略所有图片文件
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.webp
+*.svg
+*.ico
+*.psd
+*.ai
+*.eps
+
+# 忽略所有权重
+*.onnx
